@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Konisha — Frontend Developer portfolio">
+  <title>Konisha | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="header" id="top">
+    <nav class="nav container">
+      <a class="logo" href="#home">K<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><i data-lucide="menu"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch theme"><i data-lucide="moon"></i></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</span>
+          <p class="hello">Hello, I'm</p>
+          <h1>Konisha<span class="accent">.</span></h1>
+          <h2>Frontend Developer <span class="muted">/ Fresher</span></h2>
+          <p class="hero-text">I build clean, responsive and user-friendly web experiences — and I'm always curious to learn what's next.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore my work <i data-lucide="arrow-up-right"></i></a>
+            <a class="btn btn-outline" href="#contact">Get in touch</a>
+          </div>
+          <div class="social-row">
+            <a href="https://github.com/konishabala33-cell" target="_blank" rel="noreferrer" aria-label="GitHub"><i data-lucide="github"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="mailto:konishabala33@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="profile-card">
+            <div class="profile-avatar">K<span>.</span></div>
+            <div class="profile-caption"><span class="caption-line"></span><div><strong>Konisha</strong><small>Developer in progress</small></div></div>
+          </div>
+          <div class="float-tag tag-code"><i data-lucide="code-2"></i> Clean code</div>
+          <div class="float-tag tag-spark"><i data-lucide="sparkles"></i> Always learning</div>
+          <div class="hero-shape"></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+    </section>
+
+    <section class="section section-soft" id="about">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">GET TO KNOW ME</span><h2>A little about <span class="accent">me</span></h2><p>Curiosity drives me. Building useful things keeps me inspired.</p></div>
+        <div class="about-grid">
+          <div class="about-note reveal"><span class="quote-mark">“</span><p class="about-lead">I’m a B.Sc Computer Science student passionate about technology, coding, and learning new skills.</p><p>I have a strong interest in web development, AI, and software development. My goal is to build a successful career in the IT industry while continuing to explore my interest in law.</p></div>
+          <div class="about-details reveal">
+            <div class="detail-item"><span class="detail-icon"><i data-lucide="graduation-cap"></i></span><div><small>Education</small><strong>B.Sc Computer Science</strong></div></div>
+            <div class="detail-item"><span class="detail-icon"><i data-lucide="briefcase-business"></i></span><div><small>Experience</small><strong>Fresher · Open to learning</strong></div></div>
+            <div class="detail-item"><span class="detail-icon"><i data-lucide="map-pin"></i></span><div><small>Focus</small><strong>Frontend & Web Development</strong></div></div>
+            <div class="detail-item"><span class="detail-icon"><i data-lucide="target"></i></span><div><small>Career objective</small><strong>Grow through real-world projects</strong></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">WHAT I WORK WITH</span><h2>My technical <span class="accent">toolkit</span></h2><p>Technologies I’ve learned and continue to practise.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><i data-lucide="code"></i><h3>HTML5</h3><p>Semantic structure</p></article>
+          <article class="skill-card reveal"><i data-lucide="palette"></i><h3>CSS3</h3><p>Responsive styling</p></article>
+          <article class="skill-card reveal"><i data-lucide="file-code-2"></i><h3>JavaScript</h3><p>Interactive interfaces</p></article>
+          <article class="skill-card reveal"><i data-lucide="atom"></i><h3>React.js</h3><p>Component-based UI</p></article>
+          <article class="skill-card reveal"><i data-lucide="server"></i><h3>Node.js</h3><p>Server-side basics</p></article>
+          <article class="skill-card reveal"><i data-lucide="layers"></i><h3>Express.js</h3><p>REST API basics</p></article>
+          <article class="skill-card reveal"><i data-lucide="database"></i><h3>MongoDB</h3><p>Document database</p></article>
+          <article class="skill-card reveal"><i data-lucide="terminal"></i><h3>Python</h3><p>Programming fundamentals</p></article>
+          <article class="skill-card reveal"><i data-lucide="table-2"></i><h3>SQL</h3><p>Database queries</p></article>
+        </div>
+        <div class="training-strip reveal"><i data-lucide="badge-check"></i><span><strong>Hands-on training in Web Development</strong> — building practical skills through guided learning and projects.</span></div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="experience">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">MY JOURNEY</span><h2>Experience & <span class="accent">learning</span></h2><p>At the beginning of my professional journey, with a focus on building strong foundations.</p></div>
+        <div class="timeline reveal">
+          <div class="timeline-mark"></div>
+          <article class="timeline-card"><span class="timeline-date">CURRENT · LEARNING</span><h3>Web Development Trainee</h3><h4>Hands-on Training</h4><p>Practising frontend development and core web technologies through guided exercises and project work. Learning to create responsive interfaces and understand how web applications connect with backend services.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div></article>
+          <div class="timeline-mark second"></div>
+          <article class="timeline-card"><span class="timeline-date">PROFESSIONAL STATUS</span><h3>Fresher</h3><h4>Seeking an opportunity to grow</h4><p>No formal work experience yet. I’m eager to contribute, learn from a team, and turn my academic and project experience into practical results.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">SELECTED WORK</span><h2>Projects I’m <span class="accent">proud of</span></h2><p>Practical ideas that helped me apply what I’ve learned.</p></div>
+        <div class="projects-grid">
+          <article class="project-card reveal"><div class="project-art art-one"><div class="browser-top"><b></b><b></b><b></b></div><div class="tracker-ui"><span class="mini-label">MY TASKS</span><div class="fake-task"></div><div class="fake-task short"></div><div class="fake-task"></div><div class="fake-progress"><span></span></div></div><span class="art-icon"><i data-lucide="clipboard-check"></i></span></div><div class="project-content"><div class="project-meta"><span>01 / WEB APPLICATION</span><span class="project-status">College project</span></div><h3>College Assignment Tracker</h3><p>A simple task-tracking interface to organise college assignments, monitor due dates, and view submission status in one place.</p><div class="chips"><span>React.js</span><span>JavaScript</span><span>CSS</span></div></div></article>
+          <article class="project-card reveal"><div class="project-art art-two"><div class="glasses"><span></span><span></span></div><div class="sound-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="art-icon"><i data-lucide="audio-lines"></i></span></div><div class="project-content"><div class="project-meta"><span>02 / AI CONCEPT</span><span class="project-status">Concept project</span></div><h3>AI Smart Glasses</h3><p>An assistive-technology concept exploring voice guidance to help visually impaired users understand directions and navigate more independently.</p><div class="chips"><span>AI Concept</span><span>Voice Guidance</span><span>Accessibility</span></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="education">
+      <div class="container two-col">
+        <div><div class="section-heading align-left reveal"><span class="eyebrow">ACADEMIC BACKGROUND</span><h2>My <span class="accent">education</span></h2><p>The foundation behind my technical journey.</p></div><article class="education-card reveal"><span class="edu-icon"><i data-lucide="graduation-cap"></i></span><div><span class="timeline-date">UNDERGRADUATE</span><h3>Bachelor of Science</h3><h4>Computer Science</h4><p>Building foundations in programming, databases, computer systems, and software development.</p><span class="edu-tag">B.Sc Computer Science</span></div></article></div>
+        <div><div class="section-heading align-left reveal"><span class="eyebrow">CONTINUOUS LEARNING</span><h2>Certifi<span class="accent">cations</span></h2><p>Learning beyond the classroom.</p></div><div class="cert-list">
+          <article class="cert-card reveal"><span class="cert-icon"><i data-lucide="brain-circuit"></i></span><div><h3>Artificial Intelligence Fundamentals</h3><p>IBM SkillsBuild</p></div><i class="cert-check" data-lucide="badge-check"></i></article>
+          <article class="cert-card reveal"><span class="cert-icon"><i data-lucide="monitor-code"></i></span><div><h3>Front End Web Development</h3><p>Professional learning certification</p></div><i class="cert-check" data-lucide="badge-check"></i></article>
+          <article class="cert-card reveal"><span class="cert-icon"><i data-lucide="code-2"></i></span><div><h3>Python Basics</h3><p>Infosys</p></div><i class="cert-check" data-lucide="badge-check"></i></article>
+        </div></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">LET’S CONNECT</span><h2>Have a project or <span class="accent">opportunity?</span></h2><p>I’d be happy to hear from you. Let’s start a conversation.</p></div>
+        <div class="contact-grid">
+          <div class="contact-info reveal"><h3>Get in touch</h3><p>Whether it’s an internship, a fresher opportunity, or a chance to collaborate, feel free to reach out.</p><a class="contact-link" href="mailto:konishabala33@gmail.com"><span><i data-lucide="mail"></i></span><div><small>Email me</small><strong>konishabala33@gmail.com</strong></div></a><a class="contact-link" href="https://github.com/konishabala33-cell" target="_blank" rel="noreferrer"><span><i data-lucide="github"></i></span><div><small>GitHub</small><strong>konishabala33-cell</strong></div></a><a class="contact-link" href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><span><i data-lucide="linkedin"></i></span><div><small>LinkedIn</small><strong>Connect with me</strong></div></a></div>
+          <form class="contact-form reveal" id="contactForm"><div class="form-row"><label>Your name<input type="text" id="name" placeholder="Enter your name" required></label><label>Your email<input type="email" id="email" placeholder="Enter your email" required></label></div><label>Subject<input type="text" id="subject" placeholder="What would you like to discuss?" required></label><label>Message<textarea id="message" rows="5" placeholder="Write your message..." required></textarea></label><button class="btn btn-primary" type="submit">Send message <i data-lucide="send"></i></button><p class="form-note">This opens your email app with your message ready to send.</p></form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="#home">K<span>.</span></a><p>Designed & built by Konisha · <span id="year"></span></p><a href="#top" class="back-top">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
